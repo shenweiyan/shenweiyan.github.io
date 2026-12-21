@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sun, 20 Dec 2026 15:34:01 -0000</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 15:34:01 -0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 19:41:15 -0000</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:41:15 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,52 @@
     
 
     
+    
+    <item>
+      <title>慌啥子嘛</title>
+      
+      
+        
+      <dc:creator>Steven Shum</dc:creator>
+        
+      
+      
+      
+      <description>&lt;p&gt;2026 下半年的互联网上，11 月前后本山大叔的一首《慌啥子嘛》意外爆火刷屏。&lt;/p&gt;
+&lt;p&gt;这本是一场 &lt;strong&gt;&amp;ldquo;AI 造假，本尊接招&amp;rdquo;&lt;/strong&gt; 的意外联动：网友用 AI 合成赵本山的声音翻唱了一首原本无人问津的川渝方言歌，结果意外爆火。赵本山本人得知后没有追究，反而买下版权亲自真唱了一遍，让这个梗从“AI恶搞”变成了“官方玩梗”的治愈事件。&lt;/p&gt;
+&lt;!-- more --&gt;
+
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;哎呀 慌啥呀&lt;/span&gt;
+
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;慌啥子嘛 慢慢来&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;太阳下山有月亮爬上来&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;云会在 花会开&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;好运总会为你而等待&lt;/span&gt;
+
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;卸下一身的疲惫&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;今夜枕着星光再入睡&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;风啊轻轻吹&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;这一刻就忘了你是谁&lt;/span&gt;
+
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;有时清醒有时醉&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;别把所有压力自己背&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;人生路还远&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;你不必事事都完美&lt;/span&gt;
+
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;每个人都有自己的节拍&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;得不到 就放开&lt;/span&gt;
+&lt;span class=&#34;l l-Scalar l-Scalar-Plain&#34;&gt;一切都是最好的安排&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;11月18日前后，风向反转，「何不食肉糜」的说法开始刷屏，出现大量改词版本。&lt;/p&gt;
+&lt;p&gt;从个人的角度，这首歌初听的确能给人一种治愈的力量，但对于生活底层的牛马，依旧掩盖不住扑面而来的失业和焦虑。&lt;/p&gt;
+&lt;p&gt;时代洪流滚滚向前，我们都不过其中的一粒沙，如同蚍蜉撼不了大树，蝴蝶飞不过沧海。&lt;/p&gt;</description>
+      <link>https://shenwy.com/blog/discussions-202/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <source url="https://shenwy.com/feed_rss_updated.xml">维燕的数字花园</source>
+      
+      <guid isPermaLink="true">https://shenwy.com/blog/discussions-202/</guid>
+      
+    </item>
     
     <item>
       <title>MaterialX 接入 Giscus 评论系统</title>
