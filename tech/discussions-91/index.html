@@ -69,17 +69,17 @@
     
       <link rel="stylesheet" href="../../assets/document_dates/fonts/material-icons.css">
     
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/backdrop.css">
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/tippy.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/shift-away.css">
-    
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/scale.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/light.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/material.css">
     
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/tippy.css">
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/scale.css">
+    
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/backdrop.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/core/core.css">
     
@@ -2286,6 +2286,12 @@ var _hmt = _hmt || [];
 <p>Note: If you use <a href="https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build#--snp">–snp</a>, <a href="https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build#--ss">–ss</a>, and/or <a href="https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build#--exon">–exon</a>, hisat2-build will need about <strong>200 GB</strong> RAM for the human genome size as index building involves a graph construction. Otherwise, you will be able to build an index on your desktop with 8GB RAM.</p>
 <p>From <a href="https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build">hisat2-build manual with usage examples | BioQueue Encyclopedia</a></p>
 </blockquote>
+<p>在实际的构建中，mm39（GCF_000001635.27_GRCm39）的 <code>hisat2-build</code> 至少需要 <strong>150GB</strong> 的运行内存。
+</p><div class="highlight"><pre><span></span><code><span class="c1"># 2.6G: mm39.fa -&gt; mm39.normal_chr.fa</span>
+<span class="c1"># 7.4M: mm39.ss</span>
+<span class="c1"># 6.9M: mm39.exon</span>
+/software/HiSAT/hisat2-2.1.0/hisat2-build<span class="w"> </span>mm39.fa<span class="w"> </span>mm39<span class="w"> </span>--ss<span class="w"> </span>mm39.ss<span class="w"> </span>--exon<span class="w"> </span>mm39.exon
+</code></pre></div><p></p>
 
 
 

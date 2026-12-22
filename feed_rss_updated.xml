@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Mon, 21 Dec 2026 19:41:15 -0000</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 19:41:15 -0000</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 17:25:11 -0000</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:25:11 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -3595,7 +3595,13 @@ patch_directory = qhull-8.0.2
 &lt;blockquote&gt;
 &lt;p&gt;Note: If you use &lt;a href=&#34;https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build#--snp&#34;&gt;&amp;ndash;snp&lt;/a&gt;, &lt;a href=&#34;https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build#--ss&#34;&gt;&amp;ndash;ss&lt;/a&gt;, and/or &lt;a href=&#34;https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build#--exon&#34;&gt;&amp;ndash;exon&lt;/a&gt;, hisat2-build will need about &lt;strong&gt;200 GB&lt;/strong&gt; RAM for the human genome size as index building involves a graph construction. Otherwise, you will be able to build an index on your desktop with 8GB RAM.&lt;/p&gt;
 &lt;p&gt;From &lt;a href=&#34;https://open.bioqueue.org/home/knowledge/showKnowledge/sig/hisat2-build&#34;&gt;hisat2-build manual with usage examples | BioQueue Encyclopedia&lt;/a&gt;&lt;/p&gt;
-&lt;/blockquote&gt;</description>
+&lt;/blockquote&gt;
+&lt;p&gt;在实际的构建中，mm39（GCF_000001635.27_GRCm39）的 &lt;code&gt;hisat2-build&lt;/code&gt; 至少需要 &lt;strong&gt;150GB&lt;/strong&gt; 的运行内存。
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class=&#34;c1&#34;&gt;# 2.6G: mm39.fa -&amp;gt; mm39.normal_chr.fa&lt;/span&gt;
+&lt;span class=&#34;c1&#34;&gt;# 7.4M: mm39.ss&lt;/span&gt;
+&lt;span class=&#34;c1&#34;&gt;# 6.9M: mm39.exon&lt;/span&gt;
+/software/HiSAT/hisat2-2.1.0/hisat2-build&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;mm39.fa&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;mm39&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;--ss&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;mm39.ss&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;--exon&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;mm39.exon
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/p&gt;</description>
       <link>https://shenwy.com/tech/discussions-91/</link>
       <pubDate>Wed, 23 Oct 2024 00:00:00 +0000</pubDate>
       <source url="https://shenwy.com/feed_rss_updated.xml">维燕的数字花园</source>
