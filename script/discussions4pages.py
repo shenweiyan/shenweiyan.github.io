@@ -176,7 +176,7 @@ def __main__():
                 with open(changelogs_md, "w") as LMD:
                     LMD.write(c_metadata)
                     LMD.write(discussion_body)
-                    LMD.write(comments)
+                    #LMD.write(comments)
             else:
                 continue
 

@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "profile": {
+      "type": "object",
+      "properties": {
+        "login": {
+          "type": "string"
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bio": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "avatarUrl": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "followers": {
+          "type": "object",
+          "properties": {
+            "totalCount": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "totalCount"
+          ]
+        },
+        "following": {
+          "type": "object",
+          "properties": {
+            "totalCount": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "totalCount"
+          ]
+        }
+      },
+      "required": [
+        "login",
+        "name",
+        "bio",
+        "avatarUrl",
+        "url",
+        "followers",
+        "following"
+      ]
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repoId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "profile",
+    "description",
+    "repoId"
+  ]
+}
